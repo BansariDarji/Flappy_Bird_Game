@@ -85,14 +85,6 @@ The objective is to guide the bird through the pipes without colliding with obst
 
 The player must maintain control of the bird and carefully time its movements to continue playing and achieve a better score.
 
-## 📚 Project Documentation
-
-The repository also includes a PowerPoint presentation:
-
-**Flappy Bird Game Development.pptx**
-
-It provides additional project documentation and development information.
-
 ## 🎯 Learning Outcomes
 
 Through this project, I gained practical experience in:
